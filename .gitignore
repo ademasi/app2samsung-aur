@@ -1,0 +1,6 @@
+# only the packaging files belong in this repo; the rest of this
+# directory holds the extracted app and makepkg artifacts
+/*
+!/.gitignore
+!/PKGBUILD
+!/.SRCINFO
